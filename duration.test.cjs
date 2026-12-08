@@ -25,3 +25,7 @@ test('converts milliseconds to fractional seconds', () => {
 test('converts seconds to fractional hours', () => {
   assert.equal(toHours(5400), 1.5);
 });
+
+test('converts zero seconds to zero hours', () => {
+  assert.equal(toHours(0), 0);
+});
