@@ -25,3 +25,7 @@ test('converts milliseconds to fractional seconds', () => {
 test('converts seconds to fractional minutes', () => {
   assert.equal(toMinutes(90), 1.5);
 });
+
+test('converts negative seconds to zero minutes', () => {
+  assert.equal(toMinutes(-30), 0);
+});
