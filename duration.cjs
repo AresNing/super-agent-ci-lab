@@ -3,4 +3,8 @@ function toMillis(seconds) {
   return Math.round(seconds * 1000);
 }
 
-module.exports = { toMillis };
+function toSeconds(milliseconds) {
+  return milliseconds / 1000;
+}
+
+module.exports = { toMillis, toSeconds };
