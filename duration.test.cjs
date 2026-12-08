@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { toMillis, toSeconds } = require('./duration.cjs');
+const { toMillis, toSeconds, toMinutes } = require('./duration.cjs');
 
 test('converts fractional seconds to milliseconds', () => {
   assert.equal(toMillis(1.25), 1250);
@@ -20,4 +20,8 @@ test('clamps negative fractional seconds to zero', () => {
 
 test('converts milliseconds to fractional seconds', () => {
   assert.equal(toSeconds(1500), 1.5);
+});
+
+test('converts seconds to fractional minutes', () => {
+  assert.equal(toMinutes(90), 1.5);
 });

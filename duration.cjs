@@ -7,4 +7,8 @@ function toSeconds(milliseconds) {
   return milliseconds / 1000;
 }
 
-module.exports = { toMillis, toSeconds };
+function toMinutes(seconds) {
+  return seconds / 60;
+}
+
+module.exports = { toMillis, toSeconds, toMinutes };
