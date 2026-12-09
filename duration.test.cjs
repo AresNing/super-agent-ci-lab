@@ -33,3 +33,7 @@ test('converts zero seconds to zero hours', () => {
 test('converts 86400 seconds to one day', () => {
   assert.equal(toDays(86400), 1);
 });
+
+test('converts 43200 seconds to half a day', () => {
+  assert.equal(toDays(43200), 0.5);
+});
