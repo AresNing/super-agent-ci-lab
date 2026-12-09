@@ -11,4 +11,8 @@ function toHours(seconds) {
   return seconds / 3600;
 }
 
-module.exports = { toMillis, toSeconds, toHours };
+function toDays(seconds) {
+  return seconds / 86400;
+}
+
+module.exports = { toMillis, toSeconds, toHours, toDays };

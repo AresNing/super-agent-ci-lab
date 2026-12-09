@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { toMillis, toSeconds, toHours } = require('./duration.cjs');
+const { toMillis, toSeconds, toHours, toDays } = require('./duration.cjs');
 
 test('converts fractional seconds to milliseconds', () => {
   assert.equal(toMillis(1.25), 1250);
@@ -28,4 +28,16 @@ test('converts seconds to fractional hours', () => {
 
 test('converts zero seconds to zero hours', () => {
   assert.equal(toHours(0), 0);
+});
+
+test('converts 86400 seconds to one day', () => {
+  assert.equal(toDays(86400), 1);
+});
+
+test('converts 43200 seconds to half a day', () => {
+  assert.equal(toDays(43200), 0.5);
+});
+
+test('converts 172800 seconds to two days', () => {
+  assert.equal(toDays(172800), 2);
 });
