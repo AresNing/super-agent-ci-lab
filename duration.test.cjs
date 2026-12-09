@@ -37,3 +37,7 @@ test('converts 86400 seconds to one day', () => {
 test('converts 43200 seconds to half a day', () => {
   assert.equal(toDays(43200), 0.5);
 });
+
+test('converts 172800 seconds to two days', () => {
+  assert.equal(toDays(172800), 2);
+});
